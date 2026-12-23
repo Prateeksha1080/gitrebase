@@ -1,2 +1,6 @@
 git rebase
+
 this is remote repository
+
+this is local change
+
